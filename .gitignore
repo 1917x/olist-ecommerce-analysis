@@ -1,0 +1,43 @@
+01_data/raw/*
+01_data/interim/*
+01_data/outputs/*
+04_dashboard/screenshots/*
+06_assets/figures/*
+*.pbix
+*.xlsx
+*.xls
+*.csv
+*.zip
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Local-only process records; publish through the sanitized public_release list.
+00_project_control/execution_records/*
+
+# Project-local collaboration and job-search material.
+AGENTS.md
+00_project_control/handoff.md
+00_project_control/work_log.md
+00_project_control/decision_log.md
+00_project_control/public_release/*
+07_interview/*
+
+# Local-only import helper with machine-specific source paths.
+02_sql/00_schema/03_load_core_data.sql
+
+# Empty or local-only working areas.
+03_python/*
+04_dashboard/powerbi/*
+06_assets/*
+
+# Publish only the reviewed final dashboard images.
+04_dashboard/screenshots/*
+!04_dashboard/screenshots/README.md
+!04_dashboard/screenshots/01_business_overview.png
+!04_dashboard/screenshots/02_region_category_structure.png
+!04_dashboard/screenshots/03_fulfillment_review.png
+
+# Empty-directory placeholders have no public value.
+.gitkeep
